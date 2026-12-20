@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/estilo.css?v=8e74ade8f2">
+  <link rel="stylesheet" href="css/estilo.css?v=51ac585b00">
   <script type="importmap">{ "imports": { "three": "./js/three/three.module.min.js" } }</script>
 </head>
 <body>
@@ -31,6 +31,7 @@
   <div class="flotantes">
     <button id="b-izq" aria-label="Girar a la izquierda">⟲</button>
     <button id="b-der" aria-label="Girar a la derecha">⟳</button>
+    <button id="b-obra" aria-label="Modo construcción">🛠️</button>
     <button id="b-movil" class="movil-boton" aria-label="Móvil">📱</button>
   </div>
 
@@ -48,6 +49,20 @@
     <div class="necesidades" id="necesidades"></div>
   </footer>
 
+  <section class="obra" id="obra" hidden aria-label="Modo construcción">
+    <div id="obra-cuerpo"></div>
+    <nav class="obra-pestanas">
+      <button data-p="comprar">🛋️ Muebles</button>
+      <button data-p="pintar">🎨 Pintar</button>
+      <button data-p="ventanas">🪟 Ventanas</button>
+      <button id="obra-listo" class="listo">✓ Listo</button>
+    </nav>
+  </section>
+
+  <section class="obra" id="armario" hidden aria-label="Armario">
+    <div id="armario-cuerpo"></div>
+  </section>
+
   <dialog class="telefono" id="telefono">
     <div class="pantalla">
       <header><b>📱 Móvil</b><button class="cerrar" id="cerrar-movil" aria-label="Cerrar">✕</button></header>
@@ -56,6 +71,6 @@
   </dialog>
 
   <div class="carga" id="carga">Montando la casita…</div>
-  <script type="module" src="js/cargador.js?v=8e74ade8f2"></script>
+  <script type="module" src="js/cargador.js?v=51ac585b00"></script>
 </body>
 </html>
