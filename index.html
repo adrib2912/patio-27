@@ -3,12 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
-  <meta name="theme-color" content="#f6efe4">
+  <meta name="theme-color" content="#f7f0e5">
   <title>La casita</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/estilo.css?v=f026ed5bb4">
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css?v=2a59208053">
+  <link rel="stylesheet" href="css/minijuego.css?v=2a59208053">
   <script type="importmap">{ "imports": { "three": "./js/three/three.module.min.js" } }</script>
 </head>
 <body>
@@ -20,8 +21,7 @@
     <div class="velocidades" id="velocidades" role="group" aria-label="Velocidad">
       <button data-v="0" aria-label="Pausa">⏸</button>
       <button data-v="1" aria-label="Normal">▶</button>
-      <button data-v="2" aria-label="Rápido">▶▶</button>
-      <button data-v="3" aria-label="Muy rápido">▶▶▶</button>
+      <button data-v="2" aria-label="Rápido; otra vez, muy rápido">▶▶</button>
     </div>
   </header>
 
@@ -29,21 +29,22 @@
   <div class="avisos" id="avisos" aria-live="polite"></div>
 
   <div class="flotantes">
-    <button id="b-izq" aria-label="Girar a la izquierda">⟲</button>
-    <button id="b-der" aria-label="Girar a la derecha">⟳</button>
+    <div class="girar-vista">
+      <button id="b-izq" aria-label="Girar a la izquierda">⟲</button>
+      <button id="b-der" aria-label="Girar a la derecha">⟳</button>
+    </div>
     <button id="b-obra" aria-label="Modo construcción">🛠️</button>
     <button id="b-movil" class="movil-boton" aria-label="Móvil">📱</button>
   </div>
 
   <section class="menu" id="menu" hidden>
-    <header><h2 id="menu-titulo"></h2><p id="menu-info"></p></header>
+    <header><img id="menu-cara" alt="" hidden><div><h2 id="menu-titulo"></h2><p id="menu-info"></p></div><button class="cerrar" id="cerrar-menu" aria-label="Cerrar">✕</button></header>
     <div class="opciones" id="menu-opciones"></div>
   </section>
 
   <footer class="panel" id="panel">
     <div class="cabeza">
-      <b id="nombre"></b>
-      <span class="animo" id="animo"></span>
+      <button class="quien" id="b-ficha"><b id="nombre"></b><span class="animo" id="animo"></span></button>
       <div class="tareas" id="tareas"></div>
     </div>
     <div class="necesidades" id="necesidades"></div>
@@ -70,7 +71,16 @@
     </div>
   </dialog>
 
+  <dialog class="telefono" id="ficha">
+    <div class="pantalla">
+      <header><b id="ficha-nombre"></b><button class="cerrar" id="cerrar-ficha" aria-label="Cerrar">✕</button></header>
+      <div id="ficha-contenido"></div>
+    </div>
+  </dialog>
+
+  <section class="postal" id="postal" hidden></section>
+
   <div class="carga" id="carga">Montando la casita…</div>
-  <script type="module" src="js/cargador.js?v=f026ed5bb4"></script>
+  <script type="module" src="js/cargador.js?v=2a59208053"></script>
 </body>
 </html>
