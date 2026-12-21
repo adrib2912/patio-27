@@ -439,3 +439,16 @@ body.fotos .barra, body.fotos .retratos, body.fotos .flotantes, body.fotos .pane
 .foto-grande p { margin: 8px 2px 10px; font-weight: 600; }
 .foto-grande small { display: block; color: var(--suave); font-weight: 500; font-size: 12.5px; }
 .foto-grande .vender { color: var(--rojo); }
+
+/* Arreglos del revisor visual */
+.fo-regla > span:first-child { flex: none; color: var(--icono); }
+.pildora:disabled { opacity: 1; background: #d9c9b3; color: #5a4636; }
+.chip { min-height: 44px; }
+@media (max-width: 370px) {
+  .barra { left: 6px; right: 6px; gap: 4px; }
+  .reloj { padding: 4px 8px; }
+  .dinero { padding: 6px 8px; font-size: 16px; }
+  .velocidades button { width: 44px; min-width: 44px; }
+}
+.retrato .emocion .ic { width: 0.9em; height: 0.9em; }
+.fo-regla > span + span { font-size: 14px; flex: 1; }
