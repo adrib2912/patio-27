@@ -338,6 +338,7 @@ body.obra:has(#armario:not([hidden])) .flotantes { display: none; }
 .opcion .ico { color: var(--icono); line-height: 1; }
 .opcion.principal { background: var(--nogal); color: #fbf3e6; justify-content: center; }
 .opcion.principal .ico { color: #e9b98f; }
+.opcion.principal small { color: #f0cf9c; }
 .opcion:not(:disabled):active { background: #dcc6a8; color: var(--tinta); }
 .cerrar { border-radius: 8px; }
 
